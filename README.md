@@ -48,7 +48,7 @@ Make sure your system has:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/graph_reasoning_pipeline.git
+git clone https://github.com/AdityaKulkarniXD/graph_reasoning_pipeline.git
 cd graph_reasoning_pipeline
 ```
 
